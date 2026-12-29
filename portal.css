@@ -1,0 +1,45 @@
+body {
+  color-scheme: light;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 3rem;
+  background: #fff;
+  color: #242c39;
+  font: 100%/1.6 system-ui, sans-serif;
+}
+
+a {
+  color: #0059b8;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 3px solid #0059b8;
+  outline-offset: 3px;
+}
+
+body > nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem clamp(.75rem, 4vw, 1.75rem);
+  border-bottom: 1px solid #d1dbea;
+}
+
+body > nav a {
+  padding: .75rem 0;
+  font-size: .9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body > nav a:hover,
+body > nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+
+body > nav a[aria-current="page"] {
+  color: inherit;
+  text-decoration-color: #0059b8;
+  text-decoration-thickness: .15em;
+}
